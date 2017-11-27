@@ -4,5 +4,4 @@
 
 - [Setup](setup)
 - [Updating](updating)
-- [Usage](usage)
 - [Customization](customization)
