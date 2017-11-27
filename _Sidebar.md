@@ -1,0 +1,3 @@
+- [Setup](setup)
+- [Updating](updating)
+- [Customization](customization)
