@@ -1,7 +1,5 @@
 ## Welcome to the EasyRPC wiki!
 
-### This contains all you need to setup, customise, and use EasyRPC! Press the links below to get help with different steps!
+### This contains all you need to setup, customise, and use EasyRPC! 
 
-- [Setup](setup)
-- [Updating](updating)
-- [Customization](customization)
+Check the sidebar to get help with different things - setup, updates, and more!
