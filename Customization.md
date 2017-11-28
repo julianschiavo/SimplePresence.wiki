@@ -1,11 +1,10 @@
 Customizing, changing, and modifying EasyRPC to fit your needs.
-<br><br>
+<br><br><br><br>
 ## Changing Default Text
 1. Open `config.json` with a good text editor
 2. Change the `textConfig` text and `smallText`/`largeText` to the text you'd like to show on your Rich Presence by default
 3. Start EasyRPC with `npm run start`
-
-
+<br><br><br><br>
 ## Changing Images
 1. Go to [this page](https://discordapp.com/developers/applications/me) and create an app. The name you choose will show up in place of the default `programming`.
 2. Creating it will give you a "`Client ID`", open `config.json` and put it for the `clientID`
@@ -15,8 +14,7 @@ Customizing, changing, and modifying EasyRPC to fit your needs.
 3. Start EasyRPC with `npm run start`
 
 NOTE: After you've made a custom app and changed the ID in the config, you can then use the "upload images" button to open the page where you can upload images. This button can be disabled by changing `showButton` to `false` in `config.json`.
-
-
+<br><br><br><br>
 ## EasyRPC As A Package
 EasyRPC now supports building it as a package/app, which allows you to run and use it without the CLI. Make sure you do all necessary configuration and image options, as you can't change default text and image configs without re-packaging.
 1. Run `npm install electron-packager -g` in the folder where you have EasyRPC's files
@@ -25,8 +23,7 @@ EasyRPC now supports building it as a package/app, which allows you to run and u
 ```Wrote new app to /Foo/Bar/EasyRPC/EasyRPC-darwin-x64```
 4. Go inside the folder and run the app. 
 5. You should see the EasyRPC app working, with it's customization UI. As noted above, this will set your rich presence, and you can edit the text through this app, but some configs cannot be changed after packaging, unless you package again.
-
-
+<br><br><br><br>
 ## Using Timestamps
 EasyRPC has support for start and end Rich Presence timestamps.
 1. In `config.json`, change `timeType` to `start` or `end` depending on if you want a count down (end) or count up (start)
