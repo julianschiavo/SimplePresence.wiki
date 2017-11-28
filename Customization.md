@@ -1,6 +1,5 @@
 Customizing, changing, and modifying EasyRPC to fit your needs.
-
-
+<br><br>
 ## Changing Default Text
 1. Open `config.json` with a good text editor
 2. Change the `textConfig` text and `smallText`/`largeText` to the text you'd like to show on your Rich Presence by default
@@ -32,7 +31,6 @@ EasyRPC now supports building it as a package/app, which allows you to run and u
 EasyRPC has support for start and end Rich Presence timestamps.
 1. In `config.json`, change `timeType` to `start` or `end` depending on if you want a count down (end) or count up (start)
 2. Change `whatTime` to any amount of time - for example, `0s` will count up from 0 seconds if used with a `start` timestamp. 
+3. Start EasyRPC with `npm run start`
 
 NOTE: `whatTime` supports any time format, for example, `5m`, `1d`, `1440s`, or `1ms`
-
-3. Start EasyRPC with `npm run start`
