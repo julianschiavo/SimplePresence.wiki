@@ -13,6 +13,8 @@ Customizing, changing, and modifying EasyRPC to fit your needs.
 5. Put whatever you called them when uploading them (for example, `large`) for the `smallKey` and `largeKey` within `imageConfig` in `config.json` *(Note: You can put `none` for `smallKey` to only have a large image)*
 6. Start EasyRPC again with `npm run start` and enjoy your new images!
 
+NOTE: After you've made a custom app and changed the ID in the config, you can then use the "upload images" button to open the page where you can upload images. This button can be disabled by changing `showButton` to `false` in `config.json`.
+
 ## EasyRPC As A Package
 EasyRPC now supports building it as a package/app, which allows you to run and use it without the CLI. Make sure you do all necessary configuration and image options, as you can't change default text and image configs without re-packaging.
 1. Run `npm install electron-packager -g` in the folder where you have EasyRPC's files
