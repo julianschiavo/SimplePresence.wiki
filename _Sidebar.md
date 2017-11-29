@@ -6,5 +6,5 @@
 
 
 # Extra
-- [Apple Music](apple-music)
+- [Music](music)
 - [Beginner's Guide](Beginner's-Guide)
