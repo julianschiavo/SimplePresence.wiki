@@ -1,4 +1,4 @@
-Downloading, setting up, and starting to use EasyRPC.
+Downloading, setting up, and starting to use SimplePresence.
 
 When you see "run", that means type in the stuff you see and press enter.
 
