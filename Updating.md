@@ -1,4 +1,4 @@
-Updating EasyRPC to a new version.
+Updating SimplePresence to a new version.
 
 1. Run "cd SimplePresence" (created in [Setup](../wiki/setup))
 2. Run `git pull`
