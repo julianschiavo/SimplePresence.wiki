@@ -6,4 +6,5 @@
 
 
 # Extra
+- [FAQ](faq)
 - [Service Integrations](services)
