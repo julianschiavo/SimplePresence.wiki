@@ -7,4 +7,3 @@
 
 # Extra
 - [Music](music)
-- [Beginner's Guide](Beginner's-Guide)
