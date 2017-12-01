@@ -29,7 +29,7 @@ Use the names listed after the normal name for the `npm run service` command.
 - Windows, Linux
 <br><br>
 ## Google Play Music (*Coming Soon*)
-*Note: You **must** use <https://googleplaymusicdesktopplayer.com>*
+Note: You must use [this app](https://googleplaymusicdesktopplayer.com)
 ### Supports
 - Song name and artist name
 - Album art in local app
