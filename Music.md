@@ -53,7 +53,7 @@ Use the names listed after the normal name for the `npm run service` command.
 - Song name and artist name
 - Timestamps (time left in song)
 - Paused songs
-# macOS, Windows, Linux
+- macOS, Windows, Linux
 
 ### Does Not Support
 - Album art in local app
