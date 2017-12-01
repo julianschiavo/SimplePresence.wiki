@@ -1,5 +1,5 @@
 Updating EasyRPC to a new version.
 
-1. Go into your "EasyRPC" folder (made in [Setup](../wiki/setup))
+1. Run "cd SimplePresence" (created in [Setup](../wiki/setup))
 2. Run `git pull`
-3. Restart EasyRPC with `npm run start`
+3. Restart SimplePresence with `npm run start`
