@@ -1,13 +1,19 @@
 [![Example](https://github.com/justdotJS/EasyRPC/blob/master/example-music.png)]()
 
 SimplePresence now has integrations with many music apps! Find each of their features/limitations, as well as a general setup guide, below!
-Please note Apple Music only supports macOS, Spotify supports any platform's desktop app.
 
-# Setup
+# Names
+Use the names listed after the normal name for the `npm run service` command.
+- **Apple Music:** `apple`
+- **Google Play Music:** `google`
+- **lastFM:** `lastfm`
+- **Spotify:** `spotify`
+
+# Usage
 
 1. Follow everything on the [Setup](setup) page
 2. Make sure iTunes or Spotify is running, with a song playing
-3. Run `npm run apple` or `npm run spotify` based on what service you want to use
+3. Run `npm run service`, replacing `service` with the code name of the service (listed in Names above)
 4. Skip to the next song to initialise EasyRPC
 
 # Feature/Limitation List
@@ -18,26 +24,10 @@ Please note Apple Music only supports macOS, Spotify supports any platform's des
 - Timestamps (time left in song)
 - Paused songs
 - Loved songs
-<br><br><br>
-## Spotify
-### Supports
-- Song name and artist name
-- Timestamps (time left in song)
-- Paused songs
+- macOS
 
 ### Does Not Support
-- Album art in local app
-- Loved songs (doesn't exist in Spotify)
-<br><br><br>
-## lastFM (*Coming Soon*)
-### Supports
-- Song name and artist name
-
-### Does Not Support
-- Album art in local app
-- Timestamps (time left in song)
-- Loved songs
-- Paused songs
+- Windows, Linux
 <br><br><br>
 ## Google Play Music (*Coming Soon*)
 ### Supports
@@ -46,3 +36,26 @@ Please note Apple Music only supports macOS, Spotify supports any platform's des
 - Timestamps (time left in song)
 - Paused songs
 - Loved songs
+- macOS, Windows, Linux
+<br><br><br>
+## lastFM (*Coming Soon*)
+### Supports
+- Song name and artist name
+- macOS, Windows, Linux
+
+### Does Not Support
+- Album art in local app
+- Timestamps (time left in song)
+- Loved songs
+- Paused songs
+<br><br><br>
+## Spotify
+### Supports
+- Song name and artist name
+- Timestamps (time left in song)
+- Paused songs
+# macOS, Windows, Linux
+
+### Does Not Support
+- Album art in local app
+- Loved songs (doesn't exist in Spotify)
