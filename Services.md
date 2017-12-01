@@ -1,6 +1,6 @@
 [![Example](https://github.com/justdotJS/EasyRPC/blob/master/example-music.png)]()
 
-SimplePresence now has integrations with many music apps! Find each of their features/limitations, as well as a general setup guide, below!
+SimplePresence now has integrations with many music and other apps! Find each of their features/limitations, as well as a general setup guide, below!
 <br><br><br>
 # Names
 Use the names listed after the normal name for the `npm run service` command.
@@ -11,7 +11,7 @@ Use the names listed after the normal name for the `npm run service` command.
 <br><br><br>
 # Usage
 1. Follow everything on the [Setup](setup) page
-2. Make sure iTunes or Spotify is running, with a song playing
+2. Make sure one of the supported apps is running, with a song playing
 3. Run `npm run service`, replacing `service` with the code name of the service (listed in Names above)
 4. Skip to the next song to initialise EasyRPC
 <br><br><br><br><br>
@@ -29,6 +29,7 @@ Use the names listed after the normal name for the `npm run service` command.
 - Windows, Linux
 <br><br>
 ## Google Play Music (*Coming Soon*)
+*Note: You **must** use <https://googleplaymusicdesktopplayer.com>*
 ### Supports
 - Song name and artist name
 - Album art in local app
