@@ -6,6 +6,7 @@ SimplePresence now has integrations with many music and other apps! Find each of
 Use the names listed after the normal name for the `npm run service` command.
 - **Apple Music:** `apple`
 - **Google Play Music:** `google`
+- **IMDB:** `imdb`
 - **lastFM:** `lastfm`
 - **Spotify:** `spotify`
 <br><br><br>
@@ -37,6 +38,17 @@ Note: You must use [this app](https://googleplaymusicdesktopplayer.com)
 - Paused songs
 - Loved songs
 - macOS, Windows, Linux
+<br><br>
+## IMDB
+### Supports
+- Movie name and year
+- Movie poster in local app
+- Timestamps (time left in movie)
+- macOS, Windows, Linux
+
+### Does Not Support
+- Paused movies
+- Loved movies
 <br><br>
 ## lastFM (*Coming Soon*)
 ### Supports
