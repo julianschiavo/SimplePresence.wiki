@@ -1,17 +1,17 @@
-Customizing, changing, and modifying EasyRPC to fit your needs.
+Customizing, changing, and modifying SimplePresence to fit your needs.
 <br><br><br><br>
 ## Changing Default Text
-1. Open `config.json` with a good text editor
+1. Open `config.json` with Atom (install it from the link on [the Setup page](setup))
 2. Change the `textConfig` text and `smallText`/`largeText` to the text you'd like to show on your Rich Presence by default
-3. Start EasyRPC with `npm run start`
+3. Start SimplePresence by running `npm run start`
 <br><br><br><br>
 ## Changing Images
-1. Go to [this page](https://discordapp.com/developers/applications/me) and create an app. The name you choose will show up in place of the default `programming`.
+1. Go to [this page](https://discordapp.com/developers/applications/me) and create an app. The name you choose will show up in place of the default `with code`.
 2. Creating it will give you a "`Client ID`", open `config.json` and put it for the `clientID`
-3. Scroll down to the bottom of the app page and Enable Rich Presence
-4. Upload an image as "small" and an image as "large"
+3. Scroll down to the bottom of the app page and press `Enable Rich Presence`
+4. Upload an image as the "small" type and an image as the "large" type
 5. Put whatever you called them when uploading them (for example, `large`) for the `smallKey` and `largeKey` within `imageConfig` in `config.json` *(Note: You can put `none` for `smallKey` to only have a large image)*
-3. Start EasyRPC with `npm run start`
+3. Start SimplePresence with `npm run start`
 
 NOTE: After you've made a custom app and changed the ID in the config, you can then use the "upload images" button to open the page where you can upload images. This button can be disabled by changing `showButton` to `false` in `config.json`.
 <br><br><br><br>
