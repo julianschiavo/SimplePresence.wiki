@@ -17,6 +17,7 @@ When you see "run", that means type in the stuff you see and press enter.
 6. Open a file browser - this could be Finder on Mac or Windows Explorer
 7. Now, go to the folder where SimplePresence was downloaded
 8. Open `config.json` with the Atom app
+9. If you'd like different default text, change the values of the stuff inside `textConfig`. For example, changing `state` to "hi" will make "hi" be the text used by default on the start of SimplePresence.
 9. Save `config.json` and close Atom
 10. Make sure **Discord** is running (only one - you can't have more than one open!)
 11. Go back to Cmd or Terminal, and run `npm run start`
