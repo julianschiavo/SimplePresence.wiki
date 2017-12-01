@@ -12,7 +12,7 @@ When you see "run", that means type in the stuff you see and press enter.
 1. If you're on Mac/Linux, open **Terminal**. On Windows, go to the Start Menu, type in `cmd.exe` and press Enter.
 2. Run `git clone https://github.com/justdotJS/SimplePresence.git` to download the repo
 3. Run `cd SimplePresence` to go to the folder
-4. Run `cp config.json.example config.json` to initialise the configuration
+4. Run (Windows only) `copy config.json.example config.json` or (on macOS/Linux) `cp config.json.example config.json` to initialise the configuration
 5. Run `npm install` to install all the requirements
 6. Open a file browser - this could be Finder on Mac or Windows Explorer
 7. Now, go to the folder where SimplePresence was downloaded
