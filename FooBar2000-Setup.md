@@ -1,5 +1,3 @@
-# WORK IN PROGRESS!
-
 1. Go to the FooBar component "Now Playing Simple"'s site [here](http://skipyrich.com/wiki/Foobar2000:Now_Playing_Simple)
 and click "Download". 
 2. Unzip the package by extracting it into a folder and find the file named `foo_np_simple.dll`. 
@@ -47,6 +45,4 @@ $crlf()
 ```
 16. When you are done, click OK.
 17. Make sure you have foobar2000 open and start playing music. 
-18. Open your terminal and type `npm run foobar` to start the Rich Presence integration for Foobar.
-
-Originally written by Ardia#7038
+18. Open your terminal and type `npm run foobar` to start the Rich Presence integration for FooBar.
