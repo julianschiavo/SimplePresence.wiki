@@ -2,6 +2,8 @@ Downloading, setting up, and starting to use SimplePresence.
 
 When you see "run", that means type in the stuff you see and press enter.
 
+> 📣 If you prefer a visual guide, or are more of a beginner, check out [this guide](Setup-(Visual)), which has images and a very detailed and easy instruction set!
+
 # Requirements
 - Node.js and NPM
 - [Git](https://git-scm.com)
