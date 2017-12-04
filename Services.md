@@ -5,10 +5,12 @@ SimplePresence now has integrations with many music and other apps! Find each of
 # Names
 Use the names listed after the normal name for the `npm run service` command.
 - **Apple Music:** `apple`
+- **FooBar2000:** `foobar`
 - **Google Play Music:** `google`
 - **IMDB:** `imdb`
 - **lastFM:** `lastfm`
 - **Spotify:** `spotify`
+- **YouTube:** `youtube`
 <br><br><br>
 # Usage
 1. Follow everything on the [Setup](setup) page
@@ -29,7 +31,20 @@ Use the names listed after the normal name for the `npm run service` command.
 ### Does Not Support
 - Windows, Linux
 <br><br>
-## Google Play Music (*Coming Soon*)
+## FooBar2000
+Note: Read [this wiki page](FooBar2000-Setup) for FooBar2000 setup instructions.
+### Supports
+- Song name and artist name
+- Timestamps (time left in song)
+- Paused songs
+- Windows
+
+### Does Not Support
+- Album art in local app
+- Loved songs
+- macOS, Linux
+<br><br>
+## Google Play Music
 Note: You must use [this app](https://googleplaymusicdesktopplayer.com)
 ### Supports
 - Song name and artist name
@@ -50,7 +65,7 @@ Note: You must use [this app](https://googleplaymusicdesktopplayer.com)
 - Paused movies
 - Loved movies
 <br><br>
-## lastFM (*Coming Soon*)
+## lastFM
 ### Supports
 - Song name and artist name
 - macOS, Windows, Linux
@@ -70,4 +85,16 @@ Note: You must use [this app](https://googleplaymusicdesktopplayer.com)
 
 ### Does Not Support
 - Album art in local app
-- Loved songs (doesn't exist in Spotify)
+- Loved songs
+<br><br>
+## YouTube
+### Supports
+- Song name and uploader/owner name
+- macOS
+
+### Does Not Support
+- Timestamps (time left in song)
+- Paused songs
+- Any details on local app
+- Loved songs
+- Windows, Linux
