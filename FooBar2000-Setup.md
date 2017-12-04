@@ -13,11 +13,10 @@ and should appear in the list of installed components.
 8. This opens up the UI on configuring the component. 
 9. Check the "Save to file" option at the top if it isn't already. 
 10. In the "..." box, choose your foobar parent folder (where FooBar2000 is installed). 
-10a. If you do not know
+- If you do not know
 where that is, here is how: 
 - Look for your Foobar2000 shortcut on your desktop, right click it and select "Open File Location". This only brings you to the directory where all the shortcuts are installed so you do the same thing again (yes 
 you do this twice) with the Foobar2000 icon in this directory and it should bring you right to the root folder where Foobar2000 is installed with foobar2000.exe in it. Click on the path field at the top to find the path to this directory and copy it to your clipboard.
-
 11. Now that you have your path to the foobar root directory, set it as such but add the suffix 
 "\playback.txt" to your path. (So it should be `<path to foobar root directory>\playback.txt`)
 12. Set encoding to UTF-8.
