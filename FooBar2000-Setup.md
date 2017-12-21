@@ -10,13 +10,12 @@ and should appear in the list of installed components.
 7. Go to File -> Preferences, click the drop down arrow beside Tools on the left and click Now Playing Simple.
 8. This opens up the UI on configuring the component. 
 9. Check the "Save to file" option at the top if it isn't already. 
-10. In the "..." box, choose your foobar parent folder (where FooBar2000 is installed). 
+10. In the "..." box, choose your Documents folder. 
 - If you do not know
 where that is, here is how: 
-- Look for your Foobar2000 shortcut on your desktop, right click it and select "Open File Location". This only brings you to the directory where all the shortcuts are installed so you do the same thing again (yes 
-you do this twice) with the Foobar2000 icon in this directory and it should bring you right to the root folder where Foobar2000 is installed with foobar2000.exe in it. Click on the path field at the top to find the path to this directory and copy it to your clipboard.
+- Click your File Explorer icon, or right click the Windows icon on the bottom left and choose "File Explorer". On the very left under the Quick Access section, right click "Documents" and click "Properties". Copy the path beside the field "Location:".
 11. Now that you have your path to the foobar root directory, set it as such but add the suffix 
-"\playback.txt" to your path. (So it should be `<path to foobar root directory>\playback.txt`)
+"\playback.txt" to your path. It should be `<path to foobar root directory>\playback.txt`. Now, replace every single `\` in the path with `/`.
 12. Set encoding to UTF-8.
 13. "Log mode", "Delay for (ms)" and "Copy to clipboard" should be left unchecked.
 14. Click the "Events" button and make sure that "On new track", "On pause", "On stop" are all checked and leave
