@@ -45,7 +45,7 @@ Note: Read [this wiki page](FooBar2000-Setup) for FooBar2000 setup instructions.
 - macOS, Linux
 <br><br>
 ## Google Play Music
-Note: You must use [this app](https://googleplaymusicdesktopplayer.com) with `Desktop Settings > General > Enable JSON API` enabled. [![Screen](https://puu.sh/yFsN3/4ac12191ed.png)
+Note: You must use [this app](https://googleplaymusicdesktopplayer.com) with `Desktop Settings > General > Enable JSON API` enabled. ![Screen](https://puu.sh/yFsN3/4ac12191ed.png)
 ### Supports
 - Song name and artist name
 - Album art in local app
