@@ -22,5 +22,5 @@ When you see "run", that means type in the stuff you see and press enter.
 9. If you'd like different default text, change the values of the stuff inside `textConfig`. For example, changing `state` to "hi" will make "hi" be the text used by default on the start of SimplePresence.
 10. Save `config.json` and close Atom
 11. Make sure **Discord** is running (only one - you can't have more than one open!)
-12. Go back to Cmd or Terminal, and run `npm run start`
+12. Go back to Cmd or Terminal, and run `npm run custom`
 13. You have successfully set up and started SimplePresence!
